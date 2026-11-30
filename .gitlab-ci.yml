@@ -22,7 +22,7 @@ workflow:
 
 yamllint:
   stage: linting
-  image: registry.gitlab.com/pipeline-components/yamllint:0.35.30
+  image: registry.gitlab.com/pipeline-components/yamllint:0.35.31
   script:
     - yamllint -d relaxed .
 
