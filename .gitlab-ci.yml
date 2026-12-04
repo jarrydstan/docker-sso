@@ -31,7 +31,7 @@ yamllint:
 # and start a new MR pipeline (retrying the job keeps the old labels).
 authentik-breaking-changes:
   stage: linting
-  image: alpine:3.24
+  image: alpine:3.25
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
       changes:
@@ -61,7 +61,7 @@ test-compose:
 # excluded by deploy.sh and must be updated manually on the host.
 deploy-compose:
   stage: deploy
-  image: alpine:3.24
+  image: alpine:3.25
   resource_group: production
   environment:
     name: production
